@@ -133,17 +133,6 @@ Data Structures & Algorithms · Graph Theory · Object-Oriented Programming · A
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SHREYAMAHATO23&show_icons=true&theme=radical&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=FF6B8B&text_color=ffffff&border_color=FF6B8B" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHREYAMAHATO23&layout=compact&theme=radical&bg_color=0D1117&title_color=FF6B8B&text_color=ffffff&border_color=FF6B8B" alt="Top Languages" />
-
-</div>
-
----
-
 ## 🔍 What I'm Looking For
 
 - 🔍 An internship in software development or AI/ML
