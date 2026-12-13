@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF6B8B&center=true&vCenter=true&width=700&lines=B.Tech+AI%2FML+Student;Python+%7C+React+%7C+Node.js+%7C+MySQL;Building+Bridges+Between+Tech+and+People" alt="Typing SVG" />
 
-<img src="https://img.shields.io/github/followers/SHREYA-MAHATO23?style=flat-square&color=FF6B8B&labelColor=000000" alt="Followers" />
+<img src="https://img.shields.io/github/followers/SHREYAMAHATO23?style=flat-square&color=FF6B8B&labelColor=000000" alt="Followers" />
 <img src="https://img.shields.io/badge/Multilingual-English%20%7C%20Hindi%20%7C%20Bengali-FF6B8B?style=flat-square" alt="Languages" />
 
 </div>
